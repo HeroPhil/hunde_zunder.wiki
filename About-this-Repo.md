@@ -24,29 +24,6 @@ Issues können von jedem Teammitglied erstellt und bearbeitet werden. Jedes Issu
 ## CICD-Pipline
 Die CICD-Pipeline wird mit Github-Actions durchgeführt. Durch vordefiniert Konfigurationsdateien in .github/workflows werden Dockercontainer generiert welche auf folgende 2 Trigger reagieren:
 1. Pull-Requests
-> Jeder Pull-Request läuft automatisch durch die CICD-Pipeline. Dabei wird das Frontend auf Firebase Hosting deployed.
+> Jeder Pull-Request läuft automatisch durch die CICD-Pipeline. Dabei wird das Frontend gebaut und auf Firebase Hosting deployed.
 2. Merge into branch/main
-> Wird ein Merge-Commit in den main-branch durchgeführt wird die CICD ebenfalls ausgelöst. Dabei wird das Frontend auf Firebase Hosting deployed.
-
-### Jobs und Steps
-tbd
-<!-- Auszug dem Repo KinoCinema:
-(Die Pipeline besteht aus 4 Jobs, je 2 pro Front-/Backend. Jeder Job beginnt mit einem Checkout, sowie einem npm clean install.)
-#### Frontend
-* test_frontend
-  * ESLint (Prüfung aller .js Dateien auf Form)
-* deploy_frontend
-  * firebase deploy hosting (preview- / main-channel je nach trigger; verwendung von Firebase API token, gespeichert als secret in Github)
-#### Backend
-* test_backend
-  * ESLint (Prüfung aller .ts Dateien auf Form)
-  * mocha (Ausführung aller Unit-Tests)
-* build_and_deploy_backend
-  * TSC (kompilieren aller .ts Dateien in .js Dateien)
-  * firebase deploy functions (deployen aller functions)
-
--->
-
-
-
-
+> Wird ein Merge-Commit in den main-branch durchgeführt wird die CICD ebenfalls ausgelöst. Dabei wird das Frontend gebaut und auf Firebase Hosting deployed.
