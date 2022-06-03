@@ -1,4 +1,5 @@
-![Architecture](https://user-images.githubusercontent.com/57496457/171845294-45214c5c-b241-4e86-baa5-a50527617379.png)
+![Architecture](https://user-images.githubusercontent.com/57496457/171849499-5f145cf6-3aac-4600-b109-500e59045412.png)
+
 
 
 Bei unserer Lösung haben wir auf die Synergieeffekte der beiden Google Produkte "Firebase" und "Flutter" gesetzt ("FireFlutter"). Unser Frontend wird über "Firebase Hosting" bereitgestellt. Bei der Entwicklung haben wir darauf geachtet, dass unser Dienst primär mobil erreichbar ist. Die Webseite kann später auf einfachste Weise durch Flutter erstellt werden. Hierzu sind keine großen Code-Anpassungen notwendig! Unser Backend läuft bei Amazon Web Services auf einem "AWS Elastic Beanstalk".
