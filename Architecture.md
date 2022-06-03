@@ -1,4 +1,4 @@
-![Architecture](https://user-images.githubusercontent.com/57496457/171849608-d59941e2-87bf-4a6d-94dd-661980aa7ff2.svg)
+![Architecture](https://user-images.githubusercontent.com/57496457/171849726-076e4a8a-349d-4bfc-9f6c-db9ca64f585d.png)
 
 
 
