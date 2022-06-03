@@ -6,7 +6,7 @@ Welcome to the hunde_zunder wiki!
 * [Architecture](https://github.com/HeroPhil/hunde_zunder/wiki/Architecture)
     * [Frontend](https://github.com/HeroPhil/hunde_zunder/wiki/Frontend)
     * [Backend](https://github.com/HeroPhil/hunde_zunder/wiki/Backend)
-        * [API Endpoints](https://github.com/HeroPhil/hunde_zunder/wiki/Cloud-Functions)
+        * [API Endpoints](https://github.com/HeroPhil/hunde_zunder/wiki/API-Endpoints)
            
 ## Projektbeschreibung
 
