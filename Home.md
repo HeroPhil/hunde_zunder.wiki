@@ -8,6 +8,7 @@ Welcome to the hunde_zunder wiki!
     * [Frontend](https://github.com/HeroPhil/hunde_zunder/wiki/Frontend)
     * [Backend](https://github.com/HeroPhil/hunde_zunder/wiki/Backend)
         * [API Endpoints](https://github.com/HeroPhil/hunde_zunder/wiki/API-Endpoints)
+* [Open Source Contributions](https://github.com/HeroPhil/hunde_zunder/wiki/Open-Source-Contributions)
            
 ## Projektbeschreibung
 
