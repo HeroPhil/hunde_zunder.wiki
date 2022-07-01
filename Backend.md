@@ -1,1 +1,1 @@
-tbd
+Das Backend wurde in nodejs entwickelt. Beim Hosting haben wir uns für eine Lösung der Amazon Web Services entschieden. Dem Server ist ein Load Balancing (AWS Elastic Beanstalk) vorgeschaltet. 
