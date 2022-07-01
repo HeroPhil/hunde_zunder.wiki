@@ -1,1 +1,1 @@
-tbd
+Für die Dokumentation der Endpunkte wurde eine Swagger-Schnittstelle eingerichtet. Diese ist über unsere Webseite verfügbar. Ein Link zu der Swagger-Dokumentation folgt zeitnah.
