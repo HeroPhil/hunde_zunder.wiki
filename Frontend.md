@@ -1,1 +1,1 @@
-tbd
+Für das Frontend haben wir vollständig auf Flutter gesetzt. Das Flutter-Framework ermöglicht uns die Auslieferung der App für verschiedene Plattformen. Zunächst fokussieren wir uns auf die Bereitstellung als WebApp. Eine Erweiterung des Scopes ist allerdings wie bereits gesagt zu einem späteren Zeitpunkt einfach zu realisieren.
